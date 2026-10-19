@@ -1,0 +1,42 @@
+name: Test KQL and deploy disabled lab rule
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    environment: azure-lab
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: python tools/build_detection.py
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Execute regression tests on the real KQL engine
+        env:
+          WORKSPACE_ID: ${{ vars.AZURE_WORKSPACE_ID }}
+        run: python tools/run_kql_tests.py --workspace-id "$WORKSPACE_ID"
+      - name: Azure validates the rule and target workspace
+        env:
+          RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
+          WORKSPACE_NAME: ${{ vars.AZURE_WORKSPACE_NAME }}
+        run: >-
+          az deployment group validate --resource-group "$RESOURCE_GROUP"
+          --template-file build/ThreatFox_IP_Port.arm.json
+          --parameters workspaceName="$WORKSPACE_NAME" enabled=false
+      - name: Deploy disabled rule after tests and validation succeed
+        env:
+          RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
+          WORKSPACE_NAME: ${{ vars.AZURE_WORKSPACE_NAME }}
+        run: >-
+          az deployment group create --mode Incremental --resource-group "$RESOURCE_GROUP"
+          --template-file build/ThreatFox_IP_Port.arm.json
+          --parameters workspaceName="$WORKSPACE_NAME" enabled=false

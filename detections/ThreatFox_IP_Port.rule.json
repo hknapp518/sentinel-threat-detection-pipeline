@@ -1,0 +1,10 @@
+{
+  "id": "ec927188-558a-4dea-9f95-55a98fd8727c",
+  "version": "1.0.0",
+  "displayName": "LAB - ThreatFox IPv4 and port correlation",
+  "description": "Lab-only correlation of explicitly simulated allowed network events with recent ThreatFox IPv4:port indicators. A match warrants investigation and does not establish compromise. IPv6, domains and URLs are out of scope.",
+  "minimumConfidence": 75,
+  "queryFrequency": "PT15M",
+  "queryPeriod": "P7D",
+  "severity": "Medium"
+}
