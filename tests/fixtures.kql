@@ -1,0 +1,42 @@
+// Documentation IP ranges only. Fixed evaluation clock makes tests repeatable.
+let NetworkFixture = datatable(
+    TimeGenerated:datetime, DeviceName:string, SourceIP:string, DestinationIP:string,
+    DestinationPort:int, Action:string, IsSimulated:bool
+)[
+    datetime(2026-10-19T12:55:00Z), "exact", "10.0.0.1", "192.0.2.1", 443, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "exact", "10.0.0.1", "192.0.2.1", 443, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "wrong-port", "10.0.0.2", "192.0.2.1", 80, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "clean", "10.0.0.3", "192.0.2.99", 443, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "stale", "10.0.0.4", "192.0.2.2", 443, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "low-confidence", "10.0.0.5", "192.0.2.3", 443, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "null-lastseen", "10.0.0.6", "192.0.2.4", 443, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "latest-downgrade", "10.0.0.7", "192.0.2.5", 443, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "blocked", "10.0.0.8", "192.0.2.1", 443, "Blocked", true,
+    datetime(2026-10-19T12:55:00Z), "real-event", "10.0.0.9", "192.0.2.1", 443, "Allowed", false,
+    datetime(2026-10-19T12:44:59Z), "old-event", "10.0.0.10", "192.0.2.1", 443, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "future-intel", "10.0.0.11", "192.0.2.6", 443, "Allowed", true,
+    datetime(2026-10-19T12:45:00Z), "window-boundary", "10.0.0.12", "192.0.2.1", 443, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "bad-port", "10.0.0.13", "192.0.2.7", 0, "Allowed", true,
+    datetime(2026-10-19T12:55:00Z), "stale-ingestion", "10.0.0.14", "192.0.2.8", 443, "Allowed", true
+];
+let IntelFixture = datatable(
+    TimeGenerated:datetime, IOC:string, IOCType:string, MalwareFamily:string,
+    Confidence:int, FirstSeen:datetime, LastSeen:datetime
+)[
+    datetime(2026-10-19T12:00:00Z), "192.0.2.1:443", "ip:port", "OldLabel", 100, datetime(2026-10-18), datetime(2026-10-19T11:00:00Z),
+    datetime(2026-10-19T12:30:00Z), "192.0.2.1:443", "ip:port", "TestFamily", 75, datetime(2026-10-18), datetime(2026-10-19T12:00:00Z),
+    datetime(2026-10-19T12:30:00Z), "192.0.2.2:443", "ip:port", "TestFamily", 100, datetime(2026-10-01), datetime(2026-10-11),
+    datetime(2026-10-19T12:30:00Z), "192.0.2.3:443", "ip:port", "TestFamily", 74, datetime(2026-10-18), datetime(2026-10-19T12:00:00Z),
+    datetime(2026-10-19T12:30:00Z), "192.0.2.4:443", "ip:port", "TestFamily", 100, datetime(2026-10-18), datetime(null),
+    datetime(2026-10-19T12:00:00Z), "192.0.2.5:443", "ip:port", "TestFamily", 100, datetime(2026-10-18), datetime(2026-10-19T11:00:00Z),
+    datetime(2026-10-19T12:30:00Z), "192.0.2.5:443", "ip:port", "TestFamily", 20, datetime(2026-10-18), datetime(2026-10-19T12:00:00Z),
+    datetime(2026-10-19T13:01:00Z), "192.0.2.6:443", "ip:port", "TestFamily", 100, datetime(2026-10-18), datetime(2026-10-19T12:00:00Z),
+    datetime(2026-10-19T12:30:00Z), "192.0.2.7:0", "ip:port", "TestFamily", 100, datetime(2026-10-18), datetime(2026-10-19T12:00:00Z),
+    datetime(2026-10-11), "192.0.2.8:443", "ip:port", "TestFamily", 100, datetime(2026-10-18), datetime(2026-10-19T12:00:00Z)
+];
+let Expected = datatable(DeviceName:string, Confidence:int, MalwareFamily:string, DetectionSeverity:string)
+[
+    "exact", 75, "TestFamily", "Medium",
+    "null-lastseen", 100, "TestFamily", "Medium",
+    "window-boundary", 75, "TestFamily", "Medium"
+];

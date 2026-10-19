@@ -1,0 +1,33 @@
+// Shared by the deployed query and the regression harness. IPv4 ip:port only.
+let CorrelateThreatFox = (
+    Network:(TimeGenerated:datetime, DeviceName:string, SourceIP:string,
+             DestinationIP:string, DestinationPort:int, Action:string, IsSimulated:bool),
+    Intel:(TimeGenerated:datetime, IOC:string, IOCType:string, MalwareFamily:string,
+           Confidence:int, FirstSeen:datetime, LastSeen:datetime)
+) {
+    let EligibleIntel = Intel
+        | where TimeGenerated between ((EvaluationTime - 7d) .. EvaluationTime)
+        | where IOCType == "ip:port"
+        // Select the newest record BEFORE applying confidence/freshness policy.
+        | summarize arg_max(TimeGenerated, *) by IOC
+        | where Confidence between (MinimumConfidence .. 100)
+        | extend LastObserved = coalesce(LastSeen, FirstSeen)
+        | where LastObserved between ((EvaluationTime - 7d) .. EvaluationTime)
+        | where FirstSeen <= EvaluationTime
+        | extend Parts = split(IOC, ":")
+        | where array_length(Parts) == 2
+        | extend DestinationIP = tostring(Parts[0]), DestinationPort = toint(Parts[1])
+        | where isnotnull(parse_ipv4(DestinationIP))
+        | where DestinationPort between (1 .. 65535)
+        | project DestinationIP, DestinationPort, IOC, MalwareFamily, Confidence,
+                  FirstSeen, LastObserved;
+    Network
+    | where TimeGenerated between ((EvaluationTime - 15m) .. EvaluationTime)
+    | where Action =~ "Allowed" and IsSimulated == true
+    | join kind=inner EligibleIntel on DestinationIP, DestinationPort
+    | where TimeGenerated >= FirstSeen
+    // Collapse identical uploaded event tuples; this is not cross-run alert suppression.
+    | summarize by TimeGenerated, DeviceName, SourceIP, DestinationIP, DestinationPort,
+                   IOC, MalwareFamily, Confidence, LastObserved, IsSimulated
+    | extend DetectionSeverity = "Medium"
+};
