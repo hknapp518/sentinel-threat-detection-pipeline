@@ -1,0 +1,24 @@
+let SimulatedNetworkEvents = datatable(
+    EventTime:datetime,
+    DeviceName:string,
+    DestinationIP:string,
+    DestinationPort:int
+)
+[
+    datetime(2026-10-14T13:45:00Z),
+    "LAB-WIN11-01", "178.16.52.195", 3883,
+    datetime(2026-10-14T13:46:00Z),
+    "LAB-WIN11-02", "178.16.52.195", 443,
+    datetime(2026-10-14T13:47:00Z),
+    "LAB-WIN11-03", "192.0.2.10", 443
+];
+let ThreatIntel = ThreatFoxIndicators_CL
+    | where IOCType == "ip:port"
+    | summarize arg_max(TimeGenerated, *) by IOC
+    | extend DestinationIP = tostring(split(IOC, ":")[0]), ThreatPort = toint(split(IOC, ":")[1])
+    | project DestinationIP, ThreatPort, MalwareFamily, Confidence, IOC;
+SimulatedNetworkEvents
+| join kind=inner ThreatIntel on DestinationIP
+| extend DetectionSeverity = case(DestinationPort == ThreatPort, "High", "Medium")
+| project EventTime,DeviceName,DestinationIP,DestinationPort,ThreatPort,MalwareFamily,Confidence,DetectionSeverity
+| order by DetectionSeverity asc

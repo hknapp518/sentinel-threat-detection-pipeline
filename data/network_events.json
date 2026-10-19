@@ -1,0 +1,33 @@
+
+[
+  {
+    "TimeGenerated": "2026-10-14T13:45:00Z",
+    "DeviceName": "LAB-WIN11-01",
+    "SourceIP": "10.0.1.10",
+    "DestinationIP": "178.16.52.195",
+    "DestinationPort": 3883,
+    "Protocol": "TCP",
+    "Action": "Allowed",
+    "IsSimulated": true
+  },
+  {
+    "TimeGenerated": "2026-10-14T13:46:00Z",
+    "DeviceName": "LAB-WIN11-02",
+    "SourceIP": "10.0.1.11",
+    "DestinationIP": "178.16.52.195",
+    "DestinationPort": 443,
+    "Protocol": "TCP",
+    "Action": "Allowed",
+    "IsSimulated": true
+  },
+  {
+    "TimeGenerated": "2026-10-14T13:47:00Z",
+    "DeviceName": "LAB-WIN11-03",
+    "SourceIP": "10.0.1.12",
+    "DestinationIP": "192.0.2.10",
+    "DestinationPort": 443,
+    "Protocol": "TCP",
+    "Action": "Allowed",
+    "IsSimulated": true
+  }
+]

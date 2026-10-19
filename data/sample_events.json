@@ -1,0 +1,1653 @@
+[
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.507024+00:00",
+        "IOC": "https://eh.77tuna.org/cl",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:26:31+00:00",
+        "LastSeen": "2026-10-14T15:26:54+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "ab0a59f4970a96fd6e8daa4f6f8e22cd",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.507024+00:00",
+        "IOC": "https://eh.77tuna.org/p",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:25:52+00:00",
+        "LastSeen": "2026-10-14T15:26:07+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "d852ede598d72f2b3a4050576466ec62",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.507024+00:00",
+        "IOC": "https://eh.77tuna.org/p/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:25:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.507024+00:00",
+        "IOC": "https://eh.77tuna.org/py",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:22:37+00:00",
+        "LastSeen": "2026-10-14T15:24:06+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "c7a50169dbc6d842a7e7d349513f88f1",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.507024+00:00",
+        "IOC": "https://eh.77tuna.org/o8/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:20:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.507024+00:00",
+        "IOC": "https://eh.77tuna.org/o8",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:20:27+00:00",
+        "LastSeen": "2026-10-14T15:21:34+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "b89d843f29af2eed09805e9767a1165f",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.507993+00:00",
+        "IOC": "176.65.139.196:80",
+        "IOCType": "ip:port",
+        "ThreatType": "payload_delivery",
+        "MalwareFamily": "Mirai",
+        "Confidence": 75,
+        "FirstSeen": "2026-10-14T15:18:49+00:00",
+        "LastSeen": null,
+        "Reporter": "wristhulk",
+        "Tags": [
+            "honeypot",
+            "Mirai",
+            "Sh"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.509010+00:00",
+        "IOC": "64.89.160.185:80",
+        "IOCType": "ip:port",
+        "ThreatType": "payload_delivery",
+        "MalwareFamily": "Mirai",
+        "Confidence": 75,
+        "FirstSeen": "2026-10-14T15:18:44+00:00",
+        "LastSeen": null,
+        "Reporter": "wristhulk",
+        "Tags": [
+            "elf",
+            "honeypot",
+            "Mirai"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.509010+00:00",
+        "IOC": "https://eh.77tuna.org/b27",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:18:18+00:00",
+        "LastSeen": "2026-10-14T15:19:59+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "5ecaf10790d5f89db8606b207b2143e4",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.509010+00:00",
+        "IOC": "https://eh.77tuna.org/na",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:16:21+00:00",
+        "LastSeen": "2026-10-14T15:17:40+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "1718e0679220166cf123fbe6e40c635c",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org/g/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:15:51+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "buffalobrbk.duckdns.org",
+        "IOCType": "domain",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Remcos",
+        "Confidence": 75,
+        "FirstSeen": "2026-10-14T15:15:30+00:00",
+        "LastSeen": null,
+        "Reporter": "abuse_ch",
+        "Tags": [
+            "remcos"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "buffalobr.duckdns.org",
+        "IOCType": "domain",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Remcos",
+        "Confidence": 75,
+        "FirstSeen": "2026-10-14T15:15:29+00:00",
+        "LastSeen": null,
+        "Reporter": "abuse_ch",
+        "Tags": [
+            "remcos"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org/g",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:15:18+00:00",
+        "LastSeen": "2026-10-14T15:15:59+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "b89d843f29af2eed09805e9767a1165f",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org/nr",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:12:22+00:00",
+        "LastSeen": "2026-10-14T15:13:12+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "c7a50169dbc6d842a7e7d349513f88f1",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "167.99.179.106:8080",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Aisuru",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:10:57+00:00",
+        "LastSeen": null,
+        "Reporter": "Bitsight",
+        "Tags": [
+            "AISURU",
+            "c2"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org/u",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:10:49+00:00",
+        "LastSeen": "2026-10-14T15:12:09+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "ab0a59f4970a96fd6e8daa4f6f8e22cd",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org/u/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:10:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "64.89.160.17:2404",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Remcos",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:10:07+00:00",
+        "LastSeen": null,
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "remcos",
+            "REMOTEHOST"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "jaassen.lol",
+        "IOCType": "domain",
+        "ThreatType": "payload_delivery",
+        "MalwareFamily": "KongTuke",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:09:42+00:00",
+        "LastSeen": null,
+        "Reporter": "monitorsg",
+        "Tags": [
+            "Kongtuke"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org/s4",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:08:35+00:00",
+        "LastSeen": "2026-10-14T15:10:25+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "d852ede598d72f2b3a4050576466ec62",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org/r",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:06:50+00:00",
+        "LastSeen": "2026-10-14T15:08:06+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org/k4/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:05:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "tritonplus.co",
+        "IOCType": "domain",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "AsyncRAT",
+        "Confidence": 75,
+        "FirstSeen": "2026-10-14T15:05:24+00:00",
+        "LastSeen": null,
+        "Reporter": "abuse_ch",
+        "Tags": [
+            "asyncrat"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "143.198.113.241:80",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "AdaptixC2",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:05:07+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "Adaptix"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "143.198.113.241:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "AdaptixC2",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:05:06+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "Adaptix"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "124.221.141.180:8082",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Cobalt Strike",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:05:05+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "CobaltStrike"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "119.45.208.79:8084",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "VShell",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:05:05+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "Vshell"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org/k4",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:04:56+00:00",
+        "LastSeen": "2026-10-14T15:06:09+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "d852ede598d72f2b3a4050576466ec62",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org/va",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:02:15+00:00",
+        "LastSeen": "2026-10-14T15:03:43+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://31.57.109.102",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:01:58+00:00",
+        "LastSeen": "2026-10-14T15:23:02+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "2debf41cd243fa04fa0d0ba1afd03826",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://eh.77tuna.org",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:01:36+00:00",
+        "LastSeen": "2026-10-14T15:02:37+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://p6.777wins.org/t1/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:00:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://p6.777wins.org/t1",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T15:00:31+00:00",
+        "LastSeen": "2026-10-14T15:00:55+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "c7a50169dbc6d842a7e7d349513f88f1",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "axulus.io",
+        "IOCType": "domain",
+        "ThreatType": "payload_delivery",
+        "MalwareFamily": "ClearFake",
+        "Confidence": 90,
+        "FirstSeen": "2026-10-14T14:59:42+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "compromised",
+            "etherhide"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "nothingnew.wpengine.com",
+        "IOCType": "domain",
+        "ThreatType": "payload_delivery",
+        "MalwareFamily": "ClearFake",
+        "Confidence": 90,
+        "FirstSeen": "2026-10-14T14:59:41+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "compromised",
+            "etherhide"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://p6.777wins.org/fm",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:59:29+00:00",
+        "LastSeen": "2026-10-14T14:59:52+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "ab0a59f4970a96fd6e8daa4f6f8e22cd",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "http://sunderani.com:6589",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Remus",
+        "Confidence": 75,
+        "FirstSeen": "2026-10-14T14:58:27+00:00",
+        "LastSeen": null,
+        "Reporter": "Myrtus0x0",
+        "Tags": [
+            "Remus"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://p6.777wins.org/a0",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:56:27+00:00",
+        "LastSeen": "2026-10-14T14:58:08+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://p6.777wins.org/jx/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:55:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://p6.777wins.org/jx",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:54:19+00:00",
+        "LastSeen": "2026-10-14T14:55:38+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "d852ede598d72f2b3a4050576466ec62",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://p6.777wins.org/qd",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:52:52+00:00",
+        "LastSeen": "2026-10-14T14:54:08+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "c7a50169dbc6d842a7e7d349513f88f1",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://p6.777wins.org/fq",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:51:07+00:00",
+        "LastSeen": "2026-10-14T14:51:48+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.510013+00:00",
+        "IOC": "https://p6.777wins.org/fq/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:50:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/b2",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:48:45+00:00",
+        "LastSeen": "2026-10-14T14:49:42+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "b89d843f29af2eed09805e9767a1165f",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/l4a",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:46:18+00:00",
+        "LastSeen": "2026-10-14T14:48:04+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/m/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:45:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/m",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:45:31+00:00",
+        "LastSeen": null,
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/az",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:42:31+00:00",
+        "LastSeen": "2026-10-14T14:43:48+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "1718e0679220166cf123fbe6e40c635c",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/tg",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:42:08+00:00",
+        "LastSeen": null,
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "c7a50169dbc6d842a7e7d349513f88f1",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "95.117.64.34.bc.googleusercontent.com",
+        "IOCType": "domain",
+        "ThreatType": "payload_delivery",
+        "MalwareFamily": "php.shin_webshell",
+        "Confidence": 50,
+        "FirstSeen": "2026-10-14T14:42:08+00:00",
+        "LastSeen": null,
+        "Reporter": "xscon",
+        "Tags": [
+            "gif",
+            "PHP",
+            "webshell",
+            "WordPress",
+            "wp-admin"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/tg/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:40:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "phs72t70.citasasesor.com",
+        "IOCType": "domain",
+        "ThreatType": "payload_delivery",
+        "MalwareFamily": "ClearFake",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:40:38+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "ClearFake",
+            "mac-0xdcf2",
+            "macOS"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/zp",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:38:13+00:00",
+        "LastSeen": "2026-10-14T14:39:50+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "d852ede598d72f2b3a4050576466ec62",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/nh",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:37:38+00:00",
+        "LastSeen": "2026-10-14T14:37:49+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "ab0a59f4970a96fd6e8daa4f6f8e22cd",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "104.248.154.184:8443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Aisuru",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:37:36+00:00",
+        "LastSeen": null,
+        "Reporter": "Bitsight",
+        "Tags": [
+            "AISURU",
+            "c2"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/mq/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:35:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/mq",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:34:30+00:00",
+        "LastSeen": "2026-10-14T14:35:40+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/vg",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:32:19+00:00",
+        "LastSeen": "2026-10-14T14:33:32+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/tk/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:30:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/tk",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:30:33+00:00",
+        "LastSeen": "2026-10-14T14:32:02+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "c7a50169dbc6d842a7e7d349513f88f1",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/ig",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:28:16+00:00",
+        "LastSeen": "2026-10-14T14:30:24+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "c7a50169dbc6d842a7e7d349513f88f1",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/on",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:26:53+00:00",
+        "LastSeen": "2026-10-14T14:27:52+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "ab0a59f4970a96fd6e8daa4f6f8e22cd",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/ju/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:25:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "165.232.121.229:8443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Aisuru",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:24:44+00:00",
+        "LastSeen": null,
+        "Reporter": "Bitsight",
+        "Tags": [
+            "AISURU",
+            "c2"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/ju",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:24:42+00:00",
+        "LastSeen": "2026-10-14T14:25:34+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "1718e0679220166cf123fbe6e40c635c",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/xn",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:22:15+00:00",
+        "LastSeen": "2026-10-14T14:23:46+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "d852ede598d72f2b3a4050576466ec62",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/u3",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:21:48+00:00",
+        "LastSeen": "2026-10-14T14:22:12+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "ab0a59f4970a96fd6e8daa4f6f8e22cd",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/u3/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:20:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "csbmy02344.workers.dev",
+        "IOCType": "domain",
+        "ThreatType": "payload_delivery",
+        "MalwareFamily": "php.shin_webshell",
+        "Confidence": 50,
+        "FirstSeen": "2026-10-14T14:19:55+00:00",
+        "LastSeen": null,
+        "Reporter": "xscon",
+        "Tags": [
+            "Cloudflare",
+            "gif",
+            "PHP",
+            "webshell",
+            "WordPress",
+            "workers.dev",
+            "wp-admin"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/qm",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:18:20+00:00",
+        "LastSeen": "2026-10-14T14:20:02+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.511034+00:00",
+        "IOC": "https://p6.777wins.org/v9",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:16:18+00:00",
+        "LastSeen": "2026-10-14T14:17:36+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "ab0a59f4970a96fd6e8daa4f6f8e22cd",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "cisycy.workers.dev",
+        "IOCType": "domain",
+        "ThreatType": "payload_delivery",
+        "MalwareFamily": "php.shin_webshell",
+        "Confidence": 50,
+        "FirstSeen": "2026-10-14T14:15:56+00:00",
+        "LastSeen": null,
+        "Reporter": "xscon",
+        "Tags": [
+            "Cloudflare",
+            "gif",
+            "PHP",
+            "webshell",
+            "WordPress",
+            "workers.dev",
+            "wp-admin"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "https://p6.777wins.org/jf/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:15:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "https://p6.777wins.org/jf",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:14:23+00:00",
+        "LastSeen": "2026-10-14T14:14:51+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "1718e0679220166cf123fbe6e40c635c",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "https://p6.777wins.org/ico",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:12:54+00:00",
+        "LastSeen": null,
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "https://p6.777wins.org/m4",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:11:13+00:00",
+        "LastSeen": "2026-10-14T14:12:10+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "ab0a59f4970a96fd6e8daa4f6f8e22cd",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "https://p6.777wins.org/m4/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:10:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "https://p6.777wins.org/ydv",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:09:02+00:00",
+        "LastSeen": "2026-10-14T14:10:04+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "1718e0679220166cf123fbe6e40c635c",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "https://p6.777wins.org/wh",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:06:16+00:00",
+        "LastSeen": "2026-10-14T14:07:02+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "c2",
+            "c7a50169dbc6d842a7e7d349513f88f1",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "https://p6.777wins.org/wb/",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:05:48+00:00",
+        "LastSeen": null,
+        "Reporter": "crep1x",
+        "Tags": [
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "167.99.179.106:34567",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Aisuru",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:05:42+00:00",
+        "LastSeen": null,
+        "Reporter": "Bitsight",
+        "Tags": [
+            "AISURU",
+            "c2"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "124.221.141.180:8080",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Cobalt Strike",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:05:06+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "CobaltStrike"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "124.221.141.180:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Cobalt Strike",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:05:05+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "CobaltStrike"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "124.221.141.180:80",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Cobalt Strike",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:05:05+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "CobaltStrike"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "124.221.141.180:22",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Cobalt Strike",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:05:04+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "CobaltStrike"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "38.147.178.238:8084",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "VShell",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:05:03+00:00",
+        "LastSeen": null,
+        "Reporter": "anonymous",
+        "Tags": [
+            "Vshell"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "168.144.38.252:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Jackskid",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:52+00:00",
+        "LastSeen": null,
+        "Reporter": "deepfield",
+        "Tags": [
+            "botnet",
+            "DDoS",
+            "Jackskid",
+            "Mirai",
+            "rctea"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "188.166.16.176:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Jackskid",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:52+00:00",
+        "LastSeen": null,
+        "Reporter": "deepfield",
+        "Tags": [
+            "botnet",
+            "DDoS",
+            "Jackskid",
+            "Mirai",
+            "rctea"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "188.166.91.100:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Jackskid",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:52+00:00",
+        "LastSeen": null,
+        "Reporter": "deepfield",
+        "Tags": [
+            "botnet",
+            "DDoS",
+            "Jackskid",
+            "Mirai",
+            "rctea"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "68.183.26.138:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Jackskid",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:52+00:00",
+        "LastSeen": null,
+        "Reporter": "deepfield",
+        "Tags": [
+            "botnet",
+            "DDoS",
+            "Jackskid",
+            "Mirai",
+            "rctea"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "68.183.82.1:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Jackskid",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:52+00:00",
+        "LastSeen": null,
+        "Reporter": "deepfield",
+        "Tags": [
+            "botnet",
+            "DDoS",
+            "Jackskid",
+            "Mirai",
+            "rctea"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "137.184.17.100:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Jackskid",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:51+00:00",
+        "LastSeen": null,
+        "Reporter": "deepfield",
+        "Tags": [
+            "botnet",
+            "DDoS",
+            "Jackskid",
+            "Mirai",
+            "rctea"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "143.110.176.110:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Jackskid",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:51+00:00",
+        "LastSeen": null,
+        "Reporter": "deepfield",
+        "Tags": [
+            "botnet",
+            "DDoS",
+            "Jackskid",
+            "Mirai",
+            "rctea"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "143.110.219.153:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Jackskid",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:51+00:00",
+        "LastSeen": null,
+        "Reporter": "deepfield",
+        "Tags": [
+            "botnet",
+            "DDoS",
+            "Jackskid",
+            "Mirai",
+            "rctea"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "159.203.20.34:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Jackskid",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:51+00:00",
+        "LastSeen": null,
+        "Reporter": "deepfield",
+        "Tags": [
+            "botnet",
+            "DDoS",
+            "Jackskid",
+            "Mirai",
+            "rctea"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "167.71.202.101:443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Jackskid",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:51+00:00",
+        "LastSeen": null,
+        "Reporter": "deepfield",
+        "Tags": [
+            "botnet",
+            "DDoS",
+            "Jackskid",
+            "Mirai",
+            "rctea"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "167.71.59.163:8443",
+        "IOCType": "ip:port",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Aisuru",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:38+00:00",
+        "LastSeen": "2026-10-14T14:37:12+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "AISURU",
+            "c2"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "https://p6.777wins.org/wb",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:04:16+00:00",
+        "LastSeen": "2026-10-14T14:05:57+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "6713982832fdd0efe07912b12c5c5b2b",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    },
+    {
+        "TimeGenerated": "2026-10-14T15:27:31.512041+00:00",
+        "IOC": "https://cq.777wins.org/fw",
+        "IOCType": "url",
+        "ThreatType": "botnet_cc",
+        "MalwareFamily": "Vidar",
+        "Confidence": 100,
+        "FirstSeen": "2026-10-14T14:03:33+00:00",
+        "LastSeen": "2026-10-14T14:04:04+00:00",
+        "Reporter": "Bitsight",
+        "Tags": [
+            "5ecaf10790d5f89db8606b207b2143e4",
+            "c2",
+            "Loader",
+            "stealer",
+            "Vidar"
+        ]
+    }
+]
