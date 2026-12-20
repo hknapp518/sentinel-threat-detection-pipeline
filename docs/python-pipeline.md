@@ -19,3 +19,5 @@ REFRESH_SIMULATED_TIMESTAMPS=true python src/network_ingest.py
 Configure `THREATFOX_API_KEY`, `AZURE_LOGS_INGESTION_ENDPOINT`, `AZURE_DCR_IMMUTABLE_ID`, and `AZURE_NETWORK_DCR_IMMUTABLE_ID` in your local environment. Sign in with `az login` for local Azure testing. Azure permissions and DCR configuration must already exist. No secrets should be committed.
 
 **Cautions:** `sample_events.json` exports at most 100 IOCs and is not a full-feed ingestion mechanism. The existing KQL matches IPv4:port indicators and simulated traffic only. Batching limits record count, not byte size. DCR schema compatibility, cloud ingestion, deduplication across separate runs, and actual Sentinel alerts require live validation. The sample network fixture has historical timestamps; timestamp refresh is opt-in and lab-only.
+
+CI verification: run the GitHub Actions workflow on this branch before merging.
