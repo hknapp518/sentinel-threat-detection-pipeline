@@ -1,131 +1,103 @@
+"""Fetch, normalize and export ThreatFox IOCs for Azure ingestion."""
+import json
+import logging
 import os
+from collections import Counter
+from pathlib import Path
+
 import requests
 from dotenv import load_dotenv
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
-# Load the API key from .env file
-load_dotenv()
+try:
+    from .normalize import normalize_indicator
+except ImportError:
+    from normalize import normalize_indicator
 
-api_key = os.getenv("THREATFOX_API_KEY")
-
-if not api_key:
-    raise ValueError("ThreatFox API key is missing.")
-
-# ThreatFox API endpoint
-url = "https://threatfox-api.abuse.ch/api/v1/"
-
-# Request indicators from the last 24 hours
-payload = {
-    "query": "get_iocs",
-    "days": 1
-}
-
-headers = {
-    "Auth-Key": api_key
-}
-
-response = requests.post(
-    url,
-    json=payload,
-    headers=headers,
-    timeout=30
-)
-
-response.raise_for_status()
-
-data = response.json()
-
-print("ThreatFox API response status:")
-print(data.get("query_status"))
-
-print("\nNumber of indicators returned:")
-print(len(data.get("data") or []))
+API_URL = "https://threatfox-api.abuse.ch/api/v1/"
+DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / "data" / "sample_events.json"
+LOG = logging.getLogger(__name__)
 
 
-import json
-
-if data.get("data"):
-    print("\nSample ThreatFox indicator:")
-    print(json.dumps(data["data"][0], indent=4))
-
-
-from collections import Counter
-
-indicators = data.get("data") or []
-
-ioc_types = Counter(
-    indicator.get("ioc_type", "unknown")
-    for indicator in indicators
-)
-
-print("\nThreatFox IOC Type Distribution:")
-for ioc_type, count in ioc_types.most_common():
-    print(f"{ioc_type}: {count}")
-
-
-from normalize import normalize_indicator
-import json
-
-if indicators:
-    normalized = normalize_indicator(indicators[0])
-
-    print("\nNormalized ThreatFox Indicator:")
-    print(json.dumps(normalized, indent=4))
-
-
-# Validate all retrieved indicators
-normalized_indicators = []
-failed_indicators = []
-
-for indicator in indicators:
+def fetch_indicators(api_key, days=1, session=None):
+    if not api_key:
+        raise ValueError("THREATFOX_API_KEY is required")
+    if not isinstance(days, int) or days < 1:
+        raise ValueError("days must be a positive integer")
+    owns_session = session is None
+    if owns_session:
+        session = requests.Session()
+        retry = Retry(total=3, backoff_factor=1, status_forcelist=[429, 500, 502, 503, 504], allowed_methods={"POST"})
+        session.mount("https://", HTTPAdapter(max_retries=retry))
     try:
-        normalized_indicators.append(
-            normalize_indicator(indicator)
+        response = session.post(
+            API_URL, json={"query": "get_iocs", "days": days},
+            headers={"Auth-Key": api_key}, timeout=(10, 30),
         )
-    except (ValueError, TypeError, KeyError) as error:
-        failed_indicators.append({
-            "id": indicator.get("id"),
-            "error": str(error)
-        })
-
-print("\n=== Data Quality Report ===")
-print(f"Total indicators: {len(indicators)}")
-print(f"Successfully normalized: {len(normalized_indicators)}")
-print(f"Failed normalization: {len(failed_indicators)}")
-print(
-    f"Missing LastSeen: "
-    f"{sum(i['LastSeen'] is None for i in normalized_indicators)}"
-)
-
-
-# Check for duplicate indicators
-unique_keys = {
-    (i["IOCType"], i["IOC"])
-    for i in normalized_indicators
-}
-
-duplicate_count = len(normalized_indicators) - len(unique_keys)
-
-print("\n=== Deduplication Report ===")
-print(f"Total records: {len(normalized_indicators)}")
-print(f"Unique IOC/type combinations: {len(unique_keys)}")
-print(f"Duplicate combinations: {duplicate_count}")
+        response.raise_for_status()
+        payload = response.json()
+        if not isinstance(payload, dict):
+            raise ValueError("ThreatFox response must be an object")
+        status = payload.get("query_status")
+        if status not in {"ok", "no_result"}:
+            raise ValueError(f"ThreatFox query failed: {status!r}")
+        indicators = payload.get("data") or []
+        if not isinstance(indicators, list):
+            raise ValueError("ThreatFox data must be a list")
+        return indicators
+    finally:
+        if owns_session:
+            session.close()
 
 
-# Export normalized sample for Azure table schema
-import json
+def normalize_and_deduplicate(indicators):
+    """Keep the latest normalized record per IOC type/value."""
+    unique = {}
+    failures = []
+    for index, indicator in enumerate(indicators):
+        try:
+            record = normalize_indicator(indicator)
+            key = (record["IOCType"], record["IOC"])
+            old = unique.get(key)
+            if old is None or (record["LastSeen"] or "") > (old["LastSeen"] or ""):
+                unique[key] = record
+        except (ValueError, TypeError, KeyError) as exc:
+            failures.append({"index": index, "error": str(exc)})
+    return list(unique.values()), failures
 
-with open(
-    "data/sample_events.json",
-    "w",
-    encoding="utf-8"
-) as file:
-    json.dump(
-        [
-    i for i in normalized_indicators
-    if i["IOCType"] in ("ip:port", "domain", "url")
-][:100],
-        file,
-        indent=4
-    )
 
-print("Azure sample JSON file created successfully.")
+def export_indicators(records, output=DEFAULT_OUTPUT, limit=100):
+    if limit < 1:
+        raise ValueError("limit must be positive")
+    output = Path(output)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    # Atomic replacement prevents leaving a truncated export on failure.
+    import tempfile
+    temp_path = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=output.parent, delete=False) as handle:
+            temp_path = Path(handle.name)
+            json.dump(records[:limit], handle, indent=2)
+        temp_path.replace(output)
+    finally:
+        if temp_path is not None:
+            temp_path.unlink(missing_ok=True)
+    return min(len(records), limit)
+
+
+def main():
+    load_dotenv()
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    indicators = fetch_indicators(os.getenv("THREATFOX_API_KEY"))
+    records, failures = normalize_and_deduplicate(indicators)
+    exported = export_indicators(records)
+    counts = Counter(i["IOCType"] for i in records)
+    LOG.info("Fetched=%d unique=%d rejected=%d exported=%d", len(indicators), len(records), len(failures), exported)
+    LOG.info("IOC types: %s", dict(counts))
+    for failure in failures[:5]:
+        LOG.warning("Rejected IOC %s: %s", failure["index"], failure["error"])
+
+
+if __name__ == "__main__":
+    main()
