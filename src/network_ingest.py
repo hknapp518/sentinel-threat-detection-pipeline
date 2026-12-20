@@ -1,43 +1,45 @@
-
+"""Upload explicitly simulated network events to Azure Monitor."""
+import logging
 import os
-import json
+from datetime import datetime, timezone
+from pathlib import Path
 
 from dotenv import load_dotenv
-from azure.identity import ClientSecretCredential
-from azure.monitor.ingestion import LogsIngestionClient
 
-load_dotenv()
+try:
+    from .azure_ingest import read_records, upload_records
+except ImportError:
+    from azure_ingest import read_records, upload_records
 
-# Authenticate using our existing Entra ID application
-credential = ClientSecretCredential(
-    tenant_id=os.environ["AZURE_TENANT_ID"],
-    client_id=os.environ["AZURE_CLIENT_ID"],
-    client_secret=os.environ["AZURE_CLIENT_SECRET"]
-)
+LOG = logging.getLogger(__name__)
+DEFAULT_INPUT = Path(__file__).resolve().parents[1] / "data" / "network_events.json"
 
-# Connect to Azure Monitor
-client = LogsIngestionClient(
-    endpoint=os.environ["AZURE_LOGS_INGESTION_ENDPOINT"],
-    credential=credential
-)
 
-# Load simulated network events
-with open("data/network_events.json", encoding="utf-8") as file:
-    events = json.load(file)
+def prepare_simulated_events(records, *, refresh_timestamps=False):
+    if not records or not all(isinstance(event, dict) and event.get("IsSimulated") is True for event in records):
+        raise ValueError("All network events must explicitly be simulated")
+    prepared = [dict(event) for event in records]
+    if refresh_timestamps:
+        timestamp = datetime.now(timezone.utc).isoformat()
+        for event in prepared:
+            event["TimeGenerated"] = timestamp
+    return prepared
 
-# Ensure every record is explicitly labeled simulated
-if not events or not all(
-    event.get("IsSimulated") is True for event in events
-):
-    raise ValueError("All network events must be simulated.")
 
-print(f"Prepared {len(events)} simulated network events.")
+def main():
+    load_dotenv()
+    logging.basicConfig(level=logging.INFO)
+    # Opt-in: never silently change evidence timestamps.
+    refresh = os.getenv("REFRESH_SIMULATED_TIMESTAMPS", "false").lower() == "true"
+    events = prepare_simulated_events(read_records(DEFAULT_INPUT), refresh_timestamps=refresh)
+    upload_records(
+        events,
+        endpoint=os.environ["AZURE_LOGS_INGESTION_ENDPOINT"],
+        rule_id=os.environ["AZURE_NETWORK_DCR_IMMUTABLE_ID"],
+        stream_name="Custom-SOCNetworkEvents_CL",
+    )
+    LOG.info("Uploaded %d simulated network events", len(events))
 
-# Upload to the network telemetry DCR
-client.upload(
-    rule_id=os.environ["AZURE_NETWORK_DCR_IMMUTABLE_ID"],
-    stream_name="Custom-SOCNetworkEvents_CL",
-    logs=events
-)
 
-print("Network telemetry ingestion request succeeded.")
+if __name__ == "__main__":
+    main()
