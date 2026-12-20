@@ -11,13 +11,13 @@ class NormalizeTests(unittest.TestCase):
         self.assertIsNotNone(datetime.fromisoformat(result["TimeGenerated"]).tzinfo)
 
     def test_optional_fields(self):
-        result = normalize_indicator({})
+        result = normalize_indicator({"ioc": "example.org", "ioc_type": "domain"})
         self.assertIsNone(result["LastSeen"])
         self.assertEqual(result["Tags"], [])
 
     def test_invalid_timestamp(self):
         with self.assertRaises(ValueError):
-            normalize_indicator({"first_seen": "invalid"})
+            normalize_indicator({"ioc": "example.org", "ioc_type": "domain", "first_seen": "invalid"})
 
 if __name__ == "__main__":
     unittest.main()
