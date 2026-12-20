@@ -1,4 +1,5 @@
 name: Detection-as-Code checks
+# Validate Python pipeline and Terraform on every relevant change.
 on:
   push:
     paths:
