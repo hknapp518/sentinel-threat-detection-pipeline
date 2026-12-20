@@ -2,12 +2,16 @@ name: Detection-as-Code checks
 on:
   push:
     paths:
+      - 'src/**'
+      - 'requirements.txt'
       - 'detections/**'
       - 'infra/terraform/**'
       - 'tests/**'
       - '.github/workflows/detection-ci.yml'
   pull_request:
     paths:
+      - 'src/**'
+      - 'requirements.txt'
       - 'detections/**'
       - 'infra/terraform/**'
       - 'tests/**'
