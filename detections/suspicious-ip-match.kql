@@ -1,0 +1,15 @@
+let indicators = ThreatFoxIndicators_CL
+| where TimeGenerated >= ago(14d)
+| where IOCType == "ip:port"
+| extend IOCParts = split(tostring(IOC), ":")
+| where array_length(IOCParts) == 2
+| extend DestinationIP = tostring(IOCParts[0]), DestinationPort = toint(IOCParts[1])
+| where isnotempty(DestinationIP) and isnotnull(DestinationPort)
+| summarize arg_max(TimeGenerated, *) by DestinationIP, DestinationPort;
+let known = indicators | summarize KnownPorts=make_set(DestinationPort, 100) by DestinationIP;
+SOCNetworkEvents_CL
+| where TimeGenerated >= ago(1h) and IsSimulated == true
+| extend DestinationIP=tostring(DestinationIP), DestinationPort=toint(DestinationPort)
+| join kind=inner (known) on DestinationIP
+| where not(set_has_element(KnownPorts, DestinationPort))
+| project TimeGenerated, DeviceName, SourceIP, DestinationIP, DestinationPort, KnownPorts, Action
