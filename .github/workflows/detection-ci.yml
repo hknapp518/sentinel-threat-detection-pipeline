@@ -3,13 +3,13 @@ on:
   push:
     paths:
       - 'detections/**'
-      - 'infra/**'
+      - 'infra/terraform/**'
       - 'tests/**'
       - '.github/workflows/detection-ci.yml'
   pull_request:
     paths:
       - 'detections/**'
-      - 'infra/**'
+      - 'infra/terraform/**'
       - 'tests/**'
       - '.github/workflows/detection-ci.yml'
 permissions:
@@ -24,7 +24,10 @@ jobs:
           python-version: '3.11'
       - name: Run local tests
         run: python -m unittest discover -s tests -v
-      - name: Install Bicep CLI
-        run: az bicep install
-      - name: Compile Bicep
-        run: az bicep build --file infra/sentinel-rules.bicep
+      - uses: hashicorp/setup-terraform@v3
+      - name: Terraform format
+        run: terraform -chdir=infra/terraform fmt -check
+      - name: Terraform init without backend
+        run: terraform -chdir=infra/terraform init -backend=false -input=false
+      - name: Terraform validate
+        run: terraform -chdir=infra/terraform validate
