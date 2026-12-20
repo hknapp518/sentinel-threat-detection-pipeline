@@ -1,5 +1,5 @@
 name: Detection-as-Code checks
-# Validate Python pipeline and Terraform on every relevant change.
+# Re-run Python and Terraform validation after regression-test fixes.
 on:
   push:
     paths:
